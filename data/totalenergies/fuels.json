@@ -1,0 +1,53 @@
+{
+  "brand": "totalenergies",
+  "name": "TotalEnergies",
+  "countries": [
+    "FR",
+    "BE",
+    "DE",
+    "NL",
+    "LU",
+    "GB",
+    "ES",
+    "IT"
+  ],
+  "fuels": [
+    {
+      "name": "Sans Plomb 95-E10",
+      "type": "Petrol",
+      "tier": "Standard",
+      "octane": "95"
+    },
+    {
+      "name": "Excellium 98",
+      "type": "Petrol",
+      "tier": "Premium",
+      "octane": "98"
+    },
+    {
+      "name": "Diesel",
+      "type": "Diesel",
+      "tier": "Standard"
+    },
+    {
+      "name": "Excellium Diesel",
+      "type": "Diesel",
+      "tier": "Premium"
+    },
+    {
+      "name": "GPL",
+      "type": "LPG",
+      "tier": "Standard"
+    },
+    {
+      "name": "AdBlue",
+      "type": "AdBlue",
+      "tier": "Additive"
+    },
+    {
+      "name": "TotalEnergies Charge",
+      "type": "Electric",
+      "tier": "Fast"
+    }
+  ]
+}

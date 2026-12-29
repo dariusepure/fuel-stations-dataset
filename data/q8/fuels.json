@@ -1,0 +1,46 @@
+{
+  "brand": "q8",
+  "name": "Q8",
+  "countries": [
+    "IT",
+    "BE",
+    "NL",
+    "LU",
+    "DK",
+    "SE"
+  ],
+  "fuels": [
+    {
+      "name": "Q8 Super 95",
+      "type": "Petrol",
+      "tier": "Standard",
+      "octane": "95"
+    },
+    {
+      "name": "Q8 Hi Perform 100",
+      "type": "Petrol",
+      "tier": "Premium",
+      "octane": "100"
+    },
+    {
+      "name": "Q8 Diesel",
+      "type": "Diesel",
+      "tier": "Standard"
+    },
+    {
+      "name": "Q8 Hi Perform Diesel",
+      "type": "Diesel",
+      "tier": "Premium"
+    },
+    {
+      "name": "LPG",
+      "type": "LPG",
+      "tier": "Standard"
+    },
+    {
+      "name": "AdBlue",
+      "type": "AdBlue",
+      "tier": "Additive"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "brand": "bp",
+  "name": "BP",
+  "countries": [
+    "GB",
+    "DE",
+    "AT",
+    "PL",
+    "NL",
+    "ES",
+    "PT",
+    "CH"
+  ],
+  "fuels": [
+    {
+      "name": "BP Regular 95",
+      "type": "Petrol",
+      "tier": "Standard",
+      "octane": "95"
+    },
+    {
+      "name": "BP Ultimate 98",
+      "type": "Petrol",
+      "tier": "Premium",
+      "octane": "98"
+    },
+    {
+      "name": "BP Diesel",
+      "type": "Diesel",
+      "tier": "Standard"
+    },
+    {
+      "name": "BP Ultimate Diesel",
+      "type": "Diesel",
+      "tier": "Premium"
+    },
+    {
+      "name": "LPG",
+      "type": "LPG",
+      "tier": "Standard"
+    },
+    {
+      "name": "AdBlue",
+      "type": "AdBlue",
+      "tier": "Additive"
+    },
+    {
+      "name": "bp pulse",
+      "type": "Electric",
+      "tier": "Fast"
+    }
+  ]
+}

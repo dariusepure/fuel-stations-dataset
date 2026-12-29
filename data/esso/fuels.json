@@ -1,0 +1,49 @@
+{
+  "brand": "esso",
+  "name": "Esso",
+  "countries": [
+    "GB",
+    "DE",
+    "FR",
+    "IT",
+    "BE",
+    "NL",
+    "NO",
+    "CA",
+    "US"
+  ],
+  "fuels": [
+    {
+      "name": "Esso Synergy Regular 95",
+      "type": "Petrol",
+      "tier": "Standard",
+      "octane": "95"
+    },
+    {
+      "name": "Esso Synergy Supreme+ 98/99",
+      "type": "Petrol",
+      "tier": "Premium",
+      "octane": "98"
+    },
+    {
+      "name": "Esso Synergy Diesel",
+      "type": "Diesel",
+      "tier": "Standard"
+    },
+    {
+      "name": "Esso Synergy Supreme+ Diesel",
+      "type": "Diesel",
+      "tier": "Premium"
+    },
+    {
+      "name": "LPG",
+      "type": "LPG",
+      "tier": "Standard"
+    },
+    {
+      "name": "AdBlue",
+      "type": "AdBlue",
+      "tier": "Additive"
+    }
+  ]
+}

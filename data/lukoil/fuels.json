@@ -1,0 +1,53 @@
+{
+  "brand": "lukoil",
+  "name": "Lukoil",
+  "countries": [
+    "RO",
+    "BG",
+    "MD",
+    "RS",
+    "HR",
+    "BE",
+    "NL"
+  ],
+  "fuels": [
+    {
+      "name": "Euroluk 95",
+      "type": "Petrol",
+      "tier": "Standard",
+      "octane": "95"
+    },
+    {
+      "name": "Ecto Plus 95",
+      "type": "Petrol",
+      "tier": "Standard",
+      "octane": "95"
+    },
+    {
+      "name": "Ecto Sport 98",
+      "type": "Petrol",
+      "tier": "Premium",
+      "octane": "98"
+    },
+    {
+      "name": "Euro L Diesel",
+      "type": "Diesel",
+      "tier": "Standard"
+    },
+    {
+      "name": "Ecto Diesel",
+      "type": "Diesel",
+      "tier": "Premium"
+    },
+    {
+      "name": "GPL",
+      "type": "LPG",
+      "tier": "Standard"
+    },
+    {
+      "name": "AdBlue",
+      "type": "AdBlue",
+      "tier": "Additive"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "brand": "orlen",
+  "name": "ORLEN",
+  "countries": [
+    "PL",
+    "DE",
+    "CZ",
+    "SK",
+    "AT",
+    "LT",
+    "HU"
+  ],
+  "fuels": [
+    {
+      "name": "EFECTA 95",
+      "type": "Petrol",
+      "tier": "Standard",
+      "octane": "95"
+    },
+    {
+      "name": "VERVA 98",
+      "type": "Petrol",
+      "tier": "Premium",
+      "octane": "98"
+    },
+    {
+      "name": "EFECTA Diesel",
+      "type": "Diesel",
+      "tier": "Standard"
+    },
+    {
+      "name": "VERVA ON",
+      "type": "Diesel",
+      "tier": "Premium"
+    },
+    {
+      "name": "LPG",
+      "type": "LPG",
+      "tier": "Standard"
+    },
+    {
+      "name": "AdBlue",
+      "type": "AdBlue",
+      "tier": "Additive"
+    },
+    {
+      "name": "ORLEN Charge",
+      "type": "Electric",
+      "tier": "Fast"
+    }
+  ]
+}

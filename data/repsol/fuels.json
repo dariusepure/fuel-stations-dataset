@@ -1,0 +1,47 @@
+{
+  "brand": "repsol",
+  "name": "Repsol",
+  "countries": [
+    "ES",
+    "PT"
+  ],
+  "fuels": [
+    {
+      "name": "Efitec 95",
+      "type": "Petrol",
+      "tier": "Standard",
+      "octane": "95"
+    },
+    {
+      "name": "Efitec 98",
+      "type": "Petrol",
+      "tier": "Premium",
+      "octane": "98"
+    },
+    {
+      "name": "Diesel e+",
+      "type": "Diesel",
+      "tier": "Standard"
+    },
+    {
+      "name": "Diesel e+10",
+      "type": "Diesel",
+      "tier": "Premium"
+    },
+    {
+      "name": "AutoGas (GLP)",
+      "type": "LPG",
+      "tier": "Standard"
+    },
+    {
+      "name": "AdBlue",
+      "type": "AdBlue",
+      "tier": "Additive"
+    },
+    {
+      "name": "Waylet EV",
+      "type": "Electric",
+      "tier": "Fast"
+    }
+  ]
+}

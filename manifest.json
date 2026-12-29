@@ -1,0 +1,31 @@
+{
+  "name": "fuel-stations-dataset",
+  "version": "1.0.0",
+  "stats": {
+    "brands": 18,
+    "fuelProducts": 119
+  },
+  "layout": "data/<brand>/fuels.json",
+  "logos": "logos/<brand>.png",
+  "index": "index.json",
+  "brands": [
+    "aral",
+    "avia",
+    "bp",
+    "circle_k",
+    "eni",
+    "esso",
+    "gazprom",
+    "lukoil",
+    "mol",
+    "omv",
+    "orlen",
+    "petrom",
+    "q8",
+    "repsol",
+    "rompetrol",
+    "shell",
+    "socar",
+    "totalenergies"
+  ]
+}

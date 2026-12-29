@@ -1,0 +1,55 @@
+{
+  "brand": "omv",
+  "name": "OMV",
+  "countries": [
+    "AT",
+    "RO",
+    "DE",
+    "HU",
+    "SK",
+    "CZ",
+    "BG",
+    "RS",
+    "SI",
+    "HR"
+  ],
+  "fuels": [
+    {
+      "name": "OMV MaxxMotion 95",
+      "type": "Petrol",
+      "tier": "Standard",
+      "octane": "95"
+    },
+    {
+      "name": "OMV MaxxMotion 100plus",
+      "type": "Petrol",
+      "tier": "Premium",
+      "octane": "100"
+    },
+    {
+      "name": "OMV Diesel",
+      "type": "Diesel",
+      "tier": "Standard"
+    },
+    {
+      "name": "OMV MaxxMotion Diesel",
+      "type": "Diesel",
+      "tier": "Premium"
+    },
+    {
+      "name": "LPG",
+      "type": "LPG",
+      "tier": "Standard"
+    },
+    {
+      "name": "AdBlue",
+      "type": "AdBlue",
+      "tier": "Additive"
+    },
+    {
+      "name": "eMotion EV",
+      "type": "Electric",
+      "tier": "Fast"
+    }
+  ]
+}

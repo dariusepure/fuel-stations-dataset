@@ -1,0 +1,42 @@
+{
+  "brand": "petrom",
+  "name": "Petrom",
+  "countries": [
+    "RO",
+    "MD"
+  ],
+  "fuels": [
+    {
+      "name": "Standard 95",
+      "type": "Petrol",
+      "tier": "Standard",
+      "octane": "95"
+    },
+    {
+      "name": "Extra 99",
+      "type": "Petrol",
+      "tier": "Premium",
+      "octane": "99"
+    },
+    {
+      "name": "Standard Diesel",
+      "type": "Diesel",
+      "tier": "Standard"
+    },
+    {
+      "name": "Extra Diesel",
+      "type": "Diesel",
+      "tier": "Premium"
+    },
+    {
+      "name": "GPL Auto",
+      "type": "LPG",
+      "tier": "Standard"
+    },
+    {
+      "name": "AdBlue",
+      "type": "AdBlue",
+      "tier": "Additive"
+    }
+  ]
+}

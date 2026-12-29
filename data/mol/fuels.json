@@ -1,0 +1,53 @@
+{
+  "brand": "mol",
+  "name": "MOL",
+  "countries": [
+    "HU",
+    "RO",
+    "SK",
+    "CZ",
+    "HR",
+    "SI",
+    "RS",
+    "PL"
+  ],
+  "fuels": [
+    {
+      "name": "EVO 95",
+      "type": "Petrol",
+      "tier": "Standard",
+      "octane": "95"
+    },
+    {
+      "name": "EVO 100 Plus",
+      "type": "Petrol",
+      "tier": "Premium",
+      "octane": "100"
+    },
+    {
+      "name": "EVO Diesel",
+      "type": "Diesel",
+      "tier": "Standard"
+    },
+    {
+      "name": "EVO Diesel Plus",
+      "type": "Diesel",
+      "tier": "Premium"
+    },
+    {
+      "name": "LPG",
+      "type": "LPG",
+      "tier": "Standard"
+    },
+    {
+      "name": "AdBlue",
+      "type": "AdBlue",
+      "tier": "Additive"
+    },
+    {
+      "name": "MOL Plugee",
+      "type": "Electric",
+      "tier": "Fast"
+    }
+  ]
+}

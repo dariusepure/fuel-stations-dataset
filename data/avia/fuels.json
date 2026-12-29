@@ -1,0 +1,51 @@
+{
+  "brand": "avia",
+  "name": "AVIA",
+  "countries": [
+    "DE",
+    "CH",
+    "FR",
+    "NL",
+    "AT",
+    "ES",
+    "PL",
+    "IT",
+    "CZ",
+    "HU",
+    "RS"
+  ],
+  "fuels": [
+    {
+      "name": "AVIA Super 95",
+      "type": "Petrol",
+      "tier": "Standard",
+      "octane": "95"
+    },
+    {
+      "name": "AVIA Super Plus 98",
+      "type": "Petrol",
+      "tier": "Premium",
+      "octane": "98"
+    },
+    {
+      "name": "AVIA Diesel",
+      "type": "Diesel",
+      "tier": "Standard"
+    },
+    {
+      "name": "AVIA Gold Diesel",
+      "type": "Diesel",
+      "tier": "Premium"
+    },
+    {
+      "name": "LPG",
+      "type": "LPG",
+      "tier": "Standard"
+    },
+    {
+      "name": "AdBlue",
+      "type": "AdBlue",
+      "tier": "Additive"
+    }
+  ]
+}

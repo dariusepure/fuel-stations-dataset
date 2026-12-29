@@ -1,0 +1,368 @@
+{
+  "aral": {
+    "name": "Aral",
+    "path": "data/aral/fuels.json",
+    "logo": "logos/aral.png",
+    "countries": [
+      "DE",
+      "LU"
+    ],
+    "fuelTypes": [
+      "AdBlue",
+      "Diesel",
+      "Electric",
+      "LPG",
+      "Petrol"
+    ]
+  },
+  "avia": {
+    "name": "AVIA",
+    "path": "data/avia/fuels.json",
+    "logo": "logos/avia.png",
+    "countries": [
+      "DE",
+      "CH",
+      "FR",
+      "NL",
+      "AT",
+      "ES",
+      "PL",
+      "IT",
+      "CZ",
+      "HU",
+      "RS"
+    ],
+    "fuelTypes": [
+      "AdBlue",
+      "Diesel",
+      "LPG",
+      "Petrol"
+    ]
+  },
+  "bp": {
+    "name": "BP",
+    "path": "data/bp/fuels.json",
+    "logo": "logos/bp.png",
+    "countries": [
+      "GB",
+      "DE",
+      "AT",
+      "PL",
+      "NL",
+      "ES",
+      "PT",
+      "CH"
+    ],
+    "fuelTypes": [
+      "AdBlue",
+      "Diesel",
+      "Electric",
+      "LPG",
+      "Petrol"
+    ]
+  },
+  "circle_k": {
+    "name": "Circle K",
+    "path": "data/circle_k/fuels.json",
+    "logo": "logos/circle_k.png",
+    "countries": [
+      "SE",
+      "NO",
+      "DK",
+      "PL",
+      "EE",
+      "LV",
+      "LT",
+      "IE"
+    ],
+    "fuelTypes": [
+      "AdBlue",
+      "Diesel",
+      "Electric",
+      "LPG",
+      "Petrol"
+    ]
+  },
+  "eni": {
+    "name": "Eni",
+    "path": "data/eni/fuels.json",
+    "logo": "logos/eni.png",
+    "countries": [
+      "IT",
+      "AT",
+      "DE",
+      "CH",
+      "ES",
+      "FR",
+      "CZ",
+      "SK",
+      "SI"
+    ],
+    "fuelTypes": [
+      "AdBlue",
+      "CNG",
+      "Diesel",
+      "LPG",
+      "Petrol"
+    ]
+  },
+  "esso": {
+    "name": "Esso",
+    "path": "data/esso/fuels.json",
+    "logo": "logos/esso.png",
+    "countries": [
+      "GB",
+      "DE",
+      "FR",
+      "IT",
+      "BE",
+      "NL",
+      "NO",
+      "CA",
+      "US"
+    ],
+    "fuelTypes": [
+      "AdBlue",
+      "Diesel",
+      "LPG",
+      "Petrol"
+    ]
+  },
+  "gazprom": {
+    "name": "Gazprom",
+    "path": "data/gazprom/fuels.json",
+    "logo": "logos/gazprom.png",
+    "countries": [
+      "RO",
+      "BG",
+      "RS",
+      "BA"
+    ],
+    "fuelTypes": [
+      "AdBlue",
+      "Diesel",
+      "LPG",
+      "Petrol"
+    ]
+  },
+  "lukoil": {
+    "name": "Lukoil",
+    "path": "data/lukoil/fuels.json",
+    "logo": "logos/lukoil.png",
+    "countries": [
+      "RO",
+      "BG",
+      "MD",
+      "RS",
+      "HR",
+      "BE",
+      "NL"
+    ],
+    "fuelTypes": [
+      "AdBlue",
+      "Diesel",
+      "LPG",
+      "Petrol"
+    ]
+  },
+  "mol": {
+    "name": "MOL",
+    "path": "data/mol/fuels.json",
+    "logo": "logos/mol.png",
+    "countries": [
+      "HU",
+      "RO",
+      "SK",
+      "CZ",
+      "HR",
+      "SI",
+      "RS",
+      "PL"
+    ],
+    "fuelTypes": [
+      "AdBlue",
+      "Diesel",
+      "Electric",
+      "LPG",
+      "Petrol"
+    ]
+  },
+  "omv": {
+    "name": "OMV",
+    "path": "data/omv/fuels.json",
+    "logo": "logos/omv.png",
+    "countries": [
+      "AT",
+      "RO",
+      "DE",
+      "HU",
+      "SK",
+      "CZ",
+      "BG",
+      "RS",
+      "SI",
+      "HR"
+    ],
+    "fuelTypes": [
+      "AdBlue",
+      "Diesel",
+      "Electric",
+      "LPG",
+      "Petrol"
+    ]
+  },
+  "orlen": {
+    "name": "ORLEN",
+    "path": "data/orlen/fuels.json",
+    "logo": "logos/orlen.png",
+    "countries": [
+      "PL",
+      "DE",
+      "CZ",
+      "SK",
+      "AT",
+      "LT",
+      "HU"
+    ],
+    "fuelTypes": [
+      "AdBlue",
+      "Diesel",
+      "Electric",
+      "LPG",
+      "Petrol"
+    ]
+  },
+  "petrom": {
+    "name": "Petrom",
+    "path": "data/petrom/fuels.json",
+    "logo": "logos/petrom.png",
+    "countries": [
+      "RO",
+      "MD"
+    ],
+    "fuelTypes": [
+      "AdBlue",
+      "Diesel",
+      "LPG",
+      "Petrol"
+    ]
+  },
+  "q8": {
+    "name": "Q8",
+    "path": "data/q8/fuels.json",
+    "logo": "logos/q8.png",
+    "countries": [
+      "IT",
+      "BE",
+      "NL",
+      "LU",
+      "DK",
+      "SE"
+    ],
+    "fuelTypes": [
+      "AdBlue",
+      "Diesel",
+      "LPG",
+      "Petrol"
+    ]
+  },
+  "repsol": {
+    "name": "Repsol",
+    "path": "data/repsol/fuels.json",
+    "logo": "logos/repsol.png",
+    "countries": [
+      "ES",
+      "PT"
+    ],
+    "fuelTypes": [
+      "AdBlue",
+      "Diesel",
+      "Electric",
+      "LPG",
+      "Petrol"
+    ]
+  },
+  "rompetrol": {
+    "name": "Rompetrol",
+    "path": "data/rompetrol/fuels.json",
+    "logo": "logos/rompetrol.png",
+    "countries": [
+      "RO",
+      "BG",
+      "GE",
+      "MD"
+    ],
+    "fuelTypes": [
+      "AdBlue",
+      "Diesel",
+      "LPG",
+      "Petrol"
+    ]
+  },
+  "shell": {
+    "name": "Shell",
+    "path": "data/shell/fuels.json",
+    "logo": "logos/shell.png",
+    "countries": [
+      "DE",
+      "NL",
+      "GB",
+      "FR",
+      "AT",
+      "HU",
+      "PL",
+      "CZ",
+      "BG",
+      "IT",
+      "ES"
+    ],
+    "fuelTypes": [
+      "AdBlue",
+      "Diesel",
+      "Electric",
+      "LPG",
+      "Petrol"
+    ]
+  },
+  "socar": {
+    "name": "SOCAR",
+    "path": "data/socar/fuels.json",
+    "logo": "logos/socar.png",
+    "countries": [
+      "RO",
+      "AZ",
+      "CH",
+      "AT",
+      "UA",
+      "GE"
+    ],
+    "fuelTypes": [
+      "AdBlue",
+      "Diesel",
+      "LPG",
+      "Petrol"
+    ]
+  },
+  "totalenergies": {
+    "name": "TotalEnergies",
+    "path": "data/totalenergies/fuels.json",
+    "logo": "logos/totalenergies.png",
+    "countries": [
+      "FR",
+      "BE",
+      "DE",
+      "NL",
+      "LU",
+      "GB",
+      "ES",
+      "IT"
+    ],
+    "fuelTypes": [
+      "AdBlue",
+      "Diesel",
+      "Electric",
+      "LPG",
+      "Petrol"
+    ]
+  }
+}

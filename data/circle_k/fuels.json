@@ -1,0 +1,53 @@
+{
+  "brand": "circle_k",
+  "name": "Circle K",
+  "countries": [
+    "SE",
+    "NO",
+    "DK",
+    "PL",
+    "EE",
+    "LV",
+    "LT",
+    "IE"
+  ],
+  "fuels": [
+    {
+      "name": "miles 95",
+      "type": "Petrol",
+      "tier": "Standard",
+      "octane": "95"
+    },
+    {
+      "name": "milesPLUS 98",
+      "type": "Petrol",
+      "tier": "Premium",
+      "octane": "98"
+    },
+    {
+      "name": "miles Diesel",
+      "type": "Diesel",
+      "tier": "Standard"
+    },
+    {
+      "name": "milesPLUS Diesel",
+      "type": "Diesel",
+      "tier": "Premium"
+    },
+    {
+      "name": "LPG",
+      "type": "LPG",
+      "tier": "Standard"
+    },
+    {
+      "name": "AdBlue",
+      "type": "AdBlue",
+      "tier": "Additive"
+    },
+    {
+      "name": "Circle K Charge",
+      "type": "Electric",
+      "tier": "Fast"
+    }
+  ]
+}

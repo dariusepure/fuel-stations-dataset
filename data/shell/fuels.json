@@ -1,0 +1,56 @@
+{
+  "brand": "shell",
+  "name": "Shell",
+  "countries": [
+    "DE",
+    "NL",
+    "GB",
+    "FR",
+    "AT",
+    "HU",
+    "PL",
+    "CZ",
+    "BG",
+    "IT",
+    "ES"
+  ],
+  "fuels": [
+    {
+      "name": "Shell FuelSave 95",
+      "type": "Petrol",
+      "tier": "Standard",
+      "octane": "95"
+    },
+    {
+      "name": "Shell V-Power Racing",
+      "type": "Petrol",
+      "tier": "Premium",
+      "octane": "100"
+    },
+    {
+      "name": "Shell FuelSave Diesel",
+      "type": "Diesel",
+      "tier": "Standard"
+    },
+    {
+      "name": "Shell V-Power Diesel",
+      "type": "Diesel",
+      "tier": "Premium"
+    },
+    {
+      "name": "LPG / Autogas",
+      "type": "LPG",
+      "tier": "Standard"
+    },
+    {
+      "name": "AdBlue",
+      "type": "AdBlue",
+      "tier": "Additive"
+    },
+    {
+      "name": "Shell Recharge",
+      "type": "Electric",
+      "tier": "Fast"
+    }
+  ]
+}
