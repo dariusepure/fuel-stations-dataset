@@ -1,14 +1,6 @@
 {
   "brand": "q8",
   "name": "Q8",
-  "countries": [
-    "IT",
-    "BE",
-    "NL",
-    "LU",
-    "DK",
-    "SE"
-  ],
   "fuels": [
     {
       "name": "Q8 Super 95",

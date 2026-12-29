@@ -1,18 +1,6 @@
 {
   "brand": "omv",
   "name": "OMV",
-  "countries": [
-    "AT",
-    "RO",
-    "DE",
-    "HU",
-    "SK",
-    "CZ",
-    "BG",
-    "RS",
-    "SI",
-    "HR"
-  ],
   "fuels": [
     {
       "name": "OMV MaxxMotion 95",

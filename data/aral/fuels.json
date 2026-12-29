@@ -1,10 +1,6 @@
 {
   "brand": "aral",
   "name": "Aral",
-  "countries": [
-    "DE",
-    "LU"
-  ],
   "fuels": [
     {
       "name": "Aral Super 95 E10",

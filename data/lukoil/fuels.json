@@ -1,15 +1,6 @@
 {
   "brand": "lukoil",
   "name": "Lukoil",
-  "countries": [
-    "RO",
-    "BG",
-    "MD",
-    "RS",
-    "HR",
-    "BE",
-    "NL"
-  ],
   "fuels": [
     {
       "name": "Euroluk 95",

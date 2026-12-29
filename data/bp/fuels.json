@@ -1,16 +1,6 @@
 {
   "brand": "bp",
   "name": "BP",
-  "countries": [
-    "GB",
-    "DE",
-    "AT",
-    "PL",
-    "NL",
-    "ES",
-    "PT",
-    "CH"
-  ],
   "fuels": [
     {
       "name": "BP Regular 95",

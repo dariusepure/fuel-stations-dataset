@@ -1,17 +1,6 @@
 {
   "brand": "esso",
   "name": "Esso",
-  "countries": [
-    "GB",
-    "DE",
-    "FR",
-    "IT",
-    "BE",
-    "NL",
-    "NO",
-    "CA",
-    "US"
-  ],
   "fuels": [
     {
       "name": "Esso Synergy Regular 95",

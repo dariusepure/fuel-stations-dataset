@@ -1,12 +1,6 @@
 {
   "brand": "rompetrol",
   "name": "Rompetrol",
-  "countries": [
-    "RO",
-    "BG",
-    "GE",
-    "MD"
-  ],
   "fuels": [
     {
       "name": "Efix Benzina 95",

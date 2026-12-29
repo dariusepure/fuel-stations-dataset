@@ -1,15 +1,6 @@
 {
   "brand": "orlen",
   "name": "ORLEN",
-  "countries": [
-    "PL",
-    "DE",
-    "CZ",
-    "SK",
-    "AT",
-    "LT",
-    "HU"
-  ],
   "fuels": [
     {
       "name": "EFECTA 95",

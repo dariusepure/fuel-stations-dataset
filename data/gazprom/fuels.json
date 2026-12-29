@@ -1,12 +1,6 @@
 {
   "brand": "gazprom",
   "name": "Gazprom",
-  "countries": [
-    "RO",
-    "BG",
-    "RS",
-    "BA"
-  ],
   "fuels": [
     {
       "name": "Petrol 95",

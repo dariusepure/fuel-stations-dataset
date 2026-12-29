@@ -1,10 +1,6 @@
 {
   "brand": "petrom",
   "name": "Petrom",
-  "countries": [
-    "RO",
-    "MD"
-  ],
   "fuels": [
     {
       "name": "Standard 95",

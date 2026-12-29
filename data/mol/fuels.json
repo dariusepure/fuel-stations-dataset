@@ -1,16 +1,6 @@
 {
   "brand": "mol",
   "name": "MOL",
-  "countries": [
-    "HU",
-    "RO",
-    "SK",
-    "CZ",
-    "HR",
-    "SI",
-    "RS",
-    "PL"
-  ],
   "fuels": [
     {
       "name": "EVO 95",

@@ -1,14 +1,6 @@
 {
   "brand": "socar",
   "name": "SOCAR",
-  "countries": [
-    "RO",
-    "AZ",
-    "CH",
-    "AT",
-    "UA",
-    "GE"
-  ],
   "fuels": [
     {
       "name": "Nano 95",

@@ -1,16 +1,6 @@
 {
   "brand": "circle_k",
   "name": "Circle K",
-  "countries": [
-    "SE",
-    "NO",
-    "DK",
-    "PL",
-    "EE",
-    "LV",
-    "LT",
-    "IE"
-  ],
   "fuels": [
     {
       "name": "miles 95",

@@ -1,19 +1,6 @@
 {
   "brand": "shell",
   "name": "Shell",
-  "countries": [
-    "DE",
-    "NL",
-    "GB",
-    "FR",
-    "AT",
-    "HU",
-    "PL",
-    "CZ",
-    "BG",
-    "IT",
-    "ES"
-  ],
   "fuels": [
     {
       "name": "Shell FuelSave 95",

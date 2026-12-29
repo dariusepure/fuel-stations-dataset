@@ -1,17 +1,6 @@
 {
   "brand": "eni",
   "name": "Eni",
-  "countries": [
-    "IT",
-    "AT",
-    "DE",
-    "CH",
-    "ES",
-    "FR",
-    "CZ",
-    "SK",
-    "SI"
-  ],
   "fuels": [
     {
       "name": "Eni Super 95",

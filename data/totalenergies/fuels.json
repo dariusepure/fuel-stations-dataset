@@ -1,16 +1,6 @@
 {
   "brand": "totalenergies",
   "name": "TotalEnergies",
-  "countries": [
-    "FR",
-    "BE",
-    "DE",
-    "NL",
-    "LU",
-    "GB",
-    "ES",
-    "IT"
-  ],
   "fuels": [
     {
       "name": "Sans Plomb 95-E10",

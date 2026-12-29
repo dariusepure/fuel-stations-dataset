@@ -1,19 +1,6 @@
 {
   "brand": "avia",
   "name": "AVIA",
-  "countries": [
-    "DE",
-    "CH",
-    "FR",
-    "NL",
-    "AT",
-    "ES",
-    "PL",
-    "IT",
-    "CZ",
-    "HU",
-    "RS"
-  ],
   "fuels": [
     {
       "name": "AVIA Super 95",
